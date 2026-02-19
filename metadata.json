@@ -1,0 +1,5 @@
+{
+  "name": "IndAi",
+  "description": "A high-performance, responsive AI assistant with chat history and real-time streaming.",
+  "requestFramePermissions": []
+}
